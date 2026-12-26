@@ -1,3 +1,5 @@
+"""Write the alarm clock's excuse note to /output/entry.txt."""
+
 import os
 
 LINE = (
@@ -6,9 +8,12 @@ LINE = (
 )
 
 
-def main():
+OUTPUT_PATH = "/output/entry.txt"
+
+
+def main() -> None:
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         f.write(LINE + "\n")
 
 

@@ -5,10 +5,13 @@
 # Your Alarm Clock Writes Your Excuse Note
 
 A small Python program (standard library only) that writes the alarm
-clock's excuse note to `/output/entry.txt`.
+clock's excuse note to `/output/entry.txt`. The output is a single
+deterministic line, identical on every run.
 
 Run it with:
 
 ```sh
 python3 main.py
 ```
+
+It creates `/output` first if the directory does not exist yet.
